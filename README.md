@@ -1,0 +1,2 @@
+# Tarea-12-SII-POO
+Desarrollar un sistema para gestionar una biblioteca digital. El sistema permitirá administrar los libros disponibles, las categorías de libros, los usuarios registrados y el historial de préstamos.
